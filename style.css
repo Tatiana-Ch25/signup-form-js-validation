@@ -1,0 +1,159 @@
+/* ================================
+SIGN-UP FORM
+================================ */
+
+#signup-form {
+    width: 100%;
+    max-width: 420px;
+    margin: 50px auto;
+    padding: 32px;
+
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+/*================================
+FORM HEADER
+=================================*/
+
+#signup-form h1 {
+    margin: 0 0 8px;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+#signup-form > p {
+    margin: 0 0 28px;
+    text-align: center;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ================================
+LABELS
+================================ */
+
+#signup-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* ================================
+INPUTS & SELECT
+================================ */
+
+#signup-form input, 
+#signup-form select {
+    width: 100%;
+    padding: 11px 12px;
+    margin-bottom: 18px;
+
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+
+    font-size: 1rem;
+    box-sizing: border-box;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* ================================
+FOCUS
+================================ */
+
+#signup-form input:focus,
+#signup-form select:focus {
+    outline: none;
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+/* ================================
+VALIDATION STATES
+================================ */
+
+#signup-form .success {
+    border-color: #22a06b;
+}
+
+#signup-form .invalid {
+    border-color: #dc3545;
+}
+
+/* ================================
+PASSWORD ERROR
+================================ */
+#confirm-password-error {
+margin-top: -10px;
+margin-bottom: 16px;
+
+min-height: 20px;
+
+color: #dc3545;
+font-size: 0.85rem;
+
+}
+
+/* ================================
+SUBMIT BUTTON
+================================ */
+#signup-form button {
+width: 100%;
+padding: 12px;
+
+border: none;
+border-radius: 8px;
+
+background: #6c63ff;
+color: white;
+
+font-size: 1rem;
+font-weight: 600;
+
+cursor: pointer;
+
+transition: background 0.2s ease, transform 0.1s ease;
+
+}
+
+#signup-form button:hover {
+background: #574fd6;
+}
+
+#signup-form button:active {
+transform: scale(0.98);
+}
+
+/* ================================
+SUCCESS MESSAGE
+================================ */
+
+.success-message {
+    width: 100%;
+    max-width: 420px;
+    margin: 50px auto;
+    padding: 32px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.success-message h2 {
+    margin-bottom: 10px;
+}
+
+.success-message p {
+    margin: 0;
+}
+

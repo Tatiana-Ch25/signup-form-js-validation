@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form - JavaScript Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form id="signup-form">
+
+        <h1>Create your account</h1>
+        <p>Sign up to get started.</p>
+
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required minlength="3" maxlength="20" autocomplete="username">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="18" max="100" required>
+
+        <label for="country">Country</label>
+        <select name="country" id="country" required>
+            <option value="">Choose a country</option>
+            <option value="France">France</option>
+            <option value="Italy">Italy</option>
+            <option value="Spain">Spain</option>
+        </select>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" minlength="8" autocomplete="new-password" required>
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" minlength="8" autocomplete="new-password" required>
+        <p id="confirm-password-error"></p>
+
+        <button type="submit">Sign up</button>
+
+    </form>
+
+    <div id="success-message" class="success-message" hidden>
+        <h2>🎉 Account created!</h2>
+    <p id="success-text"></p>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
