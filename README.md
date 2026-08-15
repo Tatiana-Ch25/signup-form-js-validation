@@ -53,8 +53,7 @@ After completing the initial version, I refactored the validation logic to reduc
 
 ## 🔗 Live Demo
 
-Coming soon.
-
+https://tatiana-ch25.github.io/signup-form-js-validation/
 ##  Author
 
 Tatiana Chicaros
