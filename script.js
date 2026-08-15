@@ -1,6 +1,3 @@
-const successMessage = document.querySelector("#success-message");
-const successText = document.querySelector("#success-text");
-
 const signupForm = document.querySelector("#signup-form");
 
 const usernameInput = document.querySelector("#username");
@@ -11,6 +8,19 @@ const passwordInput = document.querySelector("#password");
 const confirmPasswordInput = document.querySelector("#confirmPassword");
 const confirmPasswordError = document.querySelector("#confirm-password-error");
 const usernamePattern = /^[A-Za-z0-9]+$/;
+
+const successMessage = document.querySelector("#success-message");
+const successText = document.querySelector("#success-text");
+
+function addSuccess(element) {
+    element.classList.add("success");
+    element.classList.remove("invalid");
+}
+
+function addInvalid(element) {
+    element.classList.add("invalid");
+    element.classList.remove("success");
+}
 
 
 //-----------------USERNAME-------------INPUT------------------
@@ -25,11 +35,9 @@ usernameInput.addEventListener("input", event => {
         username.length >=3 && 
         username.length <=20 
     ) {
-        usernameInput.classList.add("success");
-        usernameInput.classList.remove("invalid");
+          addSuccess(usernameInput);
     } else {
-        usernameInput.classList.add("invalid");
-        usernameInput.classList.remove("success");
+        addInvalid(usernameInput);
     }
 }); 
 
@@ -42,11 +50,9 @@ emailInput.addEventListener("input", event => {
         emailInput.classList.remove("success", "invalid");
    
     } else if (emailInput.validity.valid) {
-        emailInput.classList.add("success");
-        emailInput.classList.remove("invalid");
+        addSuccess(emailInput);
     } else {
-        emailInput.classList.add("invalid");
-        emailInput.classList.remove("success");
+        addInvalid(emailInput);
     }
 });
 
@@ -59,11 +65,9 @@ ageInput.addEventListener("input", event => {
          ageInput.classList.remove("success", "invalid");
 
     }  else if(age >= 18 && age <= 100 ) {
-        ageInput.classList.add("success");
-        ageInput.classList.remove("invalid");
+         addSuccess(ageInput);
     } else {
-        ageInput.classList.add("invalid");
-        ageInput.classList.remove("success");
+        addInvalid(ageInput);
     }
 });
 
@@ -76,8 +80,7 @@ countrySelect.addEventListener("change", event => {
         countrySelect.classList.remove("success", "invalid");
 
     }  else {
-        countrySelect.classList.add("success");
-        countrySelect.classList.remove("invalid");
+        addSuccess(countrySelect);
     }
 });
 
@@ -90,15 +93,13 @@ function validatePasswords() {
     }
 
     if (passwordInput.value === confirmPasswordInput.value) {
-        confirmPasswordInput.classList.add("success");
-        confirmPasswordInput.classList.remove("invalid");
+        addSuccess(confirmPasswordInput);
         confirmPasswordError.textContent = "";
 
         return true;
     }
 
-    confirmPasswordInput.classList.add("invalid");
-    confirmPasswordInput.classList.remove("success");
+    addInvalid(confirmPasswordInput);
     confirmPasswordError.textContent = "Passwords do not match";
 
     return false;
@@ -125,5 +126,5 @@ signupForm.addEventListener("submit", event => {
     signupForm.hidden = true;
     successMessage.hidden = false;
 
-    successText.textContent `Welcome, ${username}! Your account has been created successfully.`;
+    successText.textContent = `Welcome, ${username}! Your account has been created successfully.`;
 });
